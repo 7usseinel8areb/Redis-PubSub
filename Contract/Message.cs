@@ -1,0 +1,4 @@
+﻿namespace Contract;
+
+public sealed record Message(Guid Id, DateTime CreatedOn);
+

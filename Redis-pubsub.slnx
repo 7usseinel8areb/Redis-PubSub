@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Contract/Contract.csproj" />
+  <Project Path="Publisher-Worker/Publisher-Worker.csproj" />
+  <Project Path="Redis-publisher/Redis-publisher.csproj" />
+  <Project Path="Redis-Subscriber/Redis-Subscriber.csproj" />
+  <Project Path="Subscriber-Worker/Subscriber-Worker.csproj" />
+</Solution>
